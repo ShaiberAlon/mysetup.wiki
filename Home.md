@@ -12,3 +12,8 @@ make
 
 sudo make install
 ```
+
+
+## Installing conda
+
+I installed this outside of the anvi'o VE.
