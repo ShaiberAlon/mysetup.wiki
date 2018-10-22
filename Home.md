@@ -69,3 +69,27 @@ https://bioconda.github.io/recipes/samtools/README.html
 ```
 conda install samtools
 ```
+
+## krakenuniq
+https://github.com/fbreitwieser/krakenuniq#faq
+
+```
+cd ~/github
+git clone https://github.com/fbreitwieser/krakenuniq.git
+cd krakenuniq
+./install_krakenuniq.sh -j -c g++-8 ~/MyLibraries/krakenuniq
+echo 'export PATH=$PATH:~/MyLibraries/krakenuniq' >> ~/virtual-envs/anvio-master/bin/activate
+```
+
+## centrifuge
+
+https://bioconda.github.io/recipes/centrifuge/README.html
+
+## triaml
+https://bioconda.github.io/recipes/trimal/README.html
+
+## iqtree
+https://anaconda.org/bioconda/iqtree
+```
+conda install -c bioconda iqtree
+```
