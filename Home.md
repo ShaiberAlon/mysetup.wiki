@@ -47,6 +47,7 @@ Add relevant things to the paths:
 
 ```
 echo 'export PYTHONPATH=$PYTHONPATH:~/github/illumina-utils' >> ~/virtual-envs/anvio-master/bin/activate
+```
 
 ## Metaspades
 
