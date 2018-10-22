@@ -18,3 +18,42 @@ sudo make install
 
 I installed this outside of the anvi'o VE.
 I installed it using the installer from https://conda.io/miniconda.html.
+
+I then set up bioconda: https://bioconda.github.io/
+
+## Installing bowtie2
+https://anaconda.org/bioconda/bowtie2
+`conda install -c bioconda bowtie2`
+
+## Installing idba_ud
+
+https://anaconda.org/bioconda/idba
+```
+conda install -c bioconda idba
+```
+
+## megahit
+https://bioconda.github.io/recipes/megahit/README.html
+`conda install megahit`
+
+## Illumina Utils
+I cloned the repo from github.
+Inside the anvio VE, I installed the requirments via:
+```
+pip install -r requirements.txt
+```
+
+Add relevant things to the paths:
+
+```
+echo 'export PYTHONPATH=$PYTHONPATH:~/github/illumina-utils' >> ~/virtual-envs/anvio-master/bin/activate
+
+## Metaspades
+
+http://cab.spbu.ru/files/release3.12.0/manual.html#sec2
+
+```
+curl http://cab.spbu.ru/files/release3.12.0/SPAdes-3.12.0-Darwin.tar.gz -o SPAdes-3.12.0-Darwin.tar.gz
+tar -zxf SPAdes-3.12.0-Darwin.tar.gz
+cd SPAdes-3.12.0-Darwin/bin/
+```
