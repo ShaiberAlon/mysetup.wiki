@@ -47,6 +47,8 @@ Add relevant things to the paths:
 
 ```
 echo 'export PYTHONPATH=$PYTHONPATH:~/github/illumina-utils' >> ~/virtual-envs/anvio-master/bin/activate
+echo 'export PATH=$PATH:~/github/illumina-utils/scripts' >> ~/virtual-envs/anvio-master/bin/activate
+echo 'cd ~/github/illumina-utils && git pull && cd -' >> ~/virtual-envs/anvio-master/bin/activate
 ```
 
 ## Metaspades
@@ -58,4 +60,12 @@ cd ~/MyLibraries/
 curl http://cab.spbu.ru/files/release3.12.0/SPAdes-3.12.0-Darwin.tar.gz -o SPAdes-3.12.0-Darwin.tar.gz
 tar -zxf SPAdes-3.12.0-Darwin.tar.gz
 cd SPAdes-3.12.0-Darwin/bin/
+
+echo 'export PATH=$PATH:~/MyLibraries/SPAdes-3.12.0-Darwin/bin' >> ~/virtual-envs/anvio-master/bin/activate
+```
+
+## samtools
+https://bioconda.github.io/recipes/samtools/README.html
+```
+conda install samtools
 ```
