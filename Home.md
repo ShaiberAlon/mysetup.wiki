@@ -17,3 +17,4 @@ sudo make install
 ## Installing conda
 
 I installed this outside of the anvi'o VE.
+I installed it using the installer from https://conda.io/miniconda.html.
