@@ -93,3 +93,12 @@ https://anaconda.org/bioconda/iqtree
 ```
 conda install -c bioconda iqtree
 ```
+
+## famsa
+http://merenlab.org/2016/06/18/installing-third-party-software/#famsa
+
+```
+wget https://github.com/refresh-bio/FAMSA/releases/download/v1.2.1/famsa-1.2.1-osx -O famsa
+chmod +x famsa
+sudo mv famsa /usr/local/bin/famsa
+```
